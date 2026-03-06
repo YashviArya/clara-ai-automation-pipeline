@@ -1,0 +1,7 @@
+Rapid Plumbing Services confirmed that emergency situations include burst pipes, major leaks, and flooding.
+
+These emergency calls must be transferred to the emergency plumbing technician.
+
+If transfer fails, the caller's details and location must be collected and an urgent ticket should be created.
+
+Business hours are Monday to Saturday from 8 AM to 6 PM.

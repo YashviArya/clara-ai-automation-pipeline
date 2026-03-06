@@ -1,0 +1,20 @@
+{
+  "account_id": "acc_2",
+  "company_name": "Hello, This Is Mike From Xyz Hvac",
+  "business_hours": "Mon-Fri",
+  "office_address": null,
+  "services_supported": [
+    "hvac"
+  ],
+  "emergency_definition": [],
+  "emergency_routing_rules": null,
+  "non_emergency_routing_rules": null,
+  "call_transfer_rules": null,
+  "integration_constraints": [],
+  "after_hours_flow_summary": "Confirm emergency and attempt technician transfer",
+  "office_hours_flow_summary": "Collect caller info and route to technician",
+  "questions_or_unknowns": [
+    "emergency_definition not specified in transcript"
+  ],
+  "notes": ""
+}

@@ -1,0 +1,7 @@
+For XYZ HVAC Services, business hours are Monday to Saturday from 8 AM to 6 PM.
+
+Emergency HVAC failures should be transferred directly to the on-call HVAC technician.
+
+If the technician cannot be reached, the system should collect the caller’s contact information and schedule a callback.
+
+Non-emergency maintenance requests can be logged for next business day follow-up.

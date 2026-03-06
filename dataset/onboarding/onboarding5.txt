@@ -1,0 +1,7 @@
+Secure Alarm Systems confirmed that emergency calls involve fire alarm triggers or alarm system failures.
+
+Emergency alarm issues must be transferred to the security monitoring team.
+
+If the transfer fails, the system should collect caller information and escalate the issue internally.
+
+Business hours remain Monday through Friday from 9 AM to 5 PM.

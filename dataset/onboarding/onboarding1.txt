@@ -1,0 +1,9 @@
+During onboarding we confirmed the company name is ABC Fire Protection.
+
+Business hours are Monday to Friday from 9 AM to 5 PM.
+
+Emergency calls such as sprinkler leaks or fire alarms must be transferred directly to the on-call technician.
+
+If the transfer fails after 60 seconds, the caller’s name, phone number, and building address should be collected and dispatch should be notified.
+
+Non-emergency inspection requests should be recorded and scheduled during business hours.

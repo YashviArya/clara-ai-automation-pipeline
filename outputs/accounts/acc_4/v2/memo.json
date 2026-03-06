@@ -1,0 +1,22 @@
+{
+  "account_id": "acc_4",
+  "company_name": null,
+  "business_hours": "Mon-Sat",
+  "office_address": null,
+  "services_supported": [
+    "inspection"
+  ],
+  "emergency_definition": [
+    "water leak"
+  ],
+  "emergency_routing_rules": "direct technician transfer",
+  "non_emergency_routing_rules": null,
+  "call_transfer_rules": null,
+  "integration_constraints": [],
+  "after_hours_flow_summary": "Confirm emergency and attempt technician transfer",
+  "office_hours_flow_summary": "Collect caller info and route to technician",
+  "questions_or_unknowns": [
+    "company_name not specified in transcript"
+  ],
+  "notes": ""
+}
